@@ -1,7 +1,7 @@
 {
   "brand": {
-    "wordmark": "XI.SPACE",
-    "displayTitle": "XI STUDIO.",
+    "wordmark": "XIAOXI",
+    "displayTitle": "XIAOXI.",
     "motto": "Clarity in thought, craft in code.",
     "eyebrowZh": "作品集 · 深度博客 · 开源探索",
     "eyebrowEn": "PORTFOLIO · ESSAYS · OPEN SOURCE",
@@ -12,8 +12,8 @@
     "copyrightYear": "2026"
   },
   "social": {
-    "githubUrl": "https://github.com/your-github-id",
-    "githubHandle": "@your-github-id",
+    "githubUrl": "https://github.com/xiaoxi101",
+    "githubHandle": "@xiaoxi101",
     "wechatAccountName": "你的公众号名称",
     "wechatAccountId": "your_wechat_id",
     "wechatDescZh": "扫码或搜索关注公众号，获取最新深度文章、AI 实践笔记与开源工具更新。",

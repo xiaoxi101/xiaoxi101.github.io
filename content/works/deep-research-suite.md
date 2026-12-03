@@ -7,7 +7,7 @@ order: 1
 summary: 把复杂的商业尽调、行业研究与交叉验证封装成可追溯的 AI 研究流水线。
 tags: Agent, Deep Research, Python
 metrics: 4 阶段验证|可追溯引用|HTML+PDF 双交付
-repo: https://github.com/your-github-id
+repo: https://github.com/xiaoxi101
 date: 2026-11
 ---
 

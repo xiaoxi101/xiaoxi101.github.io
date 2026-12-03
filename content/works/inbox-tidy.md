@@ -7,7 +7,7 @@ order: 2
 summary: 自动扫描桌面与下载目录，按语义重命名并归档至本地 Obsidian 知识库与冷存储。
 tags: Obsidian, macOS, CLI
 metrics: 零误删策略|语义重命名|双盘联动
-repo: https://github.com/your-github-id
+repo: https://github.com/xiaoxi101
 date: 2026-10
 ---
 

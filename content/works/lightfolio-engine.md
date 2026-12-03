@@ -7,7 +7,7 @@ order: 5
 summary: 清爽编辑风的「作品集 + 博客」二合一静态建站模板，纯 Markdown 驱动、秒级构建。
 tags: Static Site, Markdown, Design
 metrics: 0 第三方依赖|秒级构建|双语切换
-repo: https://github.com/your-github-id
+repo: https://github.com/xiaoxi101
 date: 2026-12
 ---
 

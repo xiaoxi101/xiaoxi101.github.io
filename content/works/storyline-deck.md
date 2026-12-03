@@ -7,7 +7,7 @@ order: 3
 summary: 将零散访谈纪要、数据表与网页摘录重构为 SCQA 主线与逐页演示文稿大纲。
 tags: SCQA, Storytelling, Consulting
 metrics: 信息零丢失|覆盖率审计|逐页讲稿
-repo: https://github.com/your-github-id
+repo: https://github.com/xiaoxi101
 date: 2026-09
 ---
 

@@ -7,7 +7,7 @@ order: 4
 summary: 用声明式 JSON 快速生成瀑布图、Mekko 矩阵与离线可编辑的交互式图表文件。
 tags: Visualization, PPTX, HTML
 metrics: 50+ 图表模板|可编辑图形|内置配色集
-repo: https://github.com/your-github-id
+repo: https://github.com/xiaoxi101
 date: 2026-08
 ---
 
