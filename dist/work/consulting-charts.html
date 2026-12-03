@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulting Charts 咨询级图表生成器 — XI STUDIO.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css?v=2654c317">
+</head>
+<body>
+  <div id="readingProgress" class="reading-progress"></div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-mark">
+        <span class="brand-dot"></span>
+        <span>XI.SPACE</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#works" class="nav-link active" data-zh="作品集" data-en="Works">作品集</a>
+        <a href="../blog.html" class="nav-link " data-zh="博客专栏" data-en="Blog">博客专栏</a>
+        <a href="../index.html#connect" class="nav-link" data-zh="关于与联系" data-en="Connect">关于与联系</a>
+        <a href="https://github.com/your-github-id" target="_blank" rel="noopener" class="nav-link"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>GitHub</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggleBtn" type="button" class="keycap-btn" title="切换中英文 / Switch Language">
+          <span class="keycap-led"></span>
+          <span id="langKeyLabel">中 / EN</span>
+        </button>
+        <button type="button" class="btn-pill btn-primary" data-open-modal="wechatModal">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg>
+          <span data-zh="公众号" data-en="WeChat">公众号</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+        <section class="detail-hero">
+          <div class="container">
+            <div class="breadcrumb"><a href="../index.html">首页</a><span>/</span><a href="../index.html#works">作品集</a><span>/</span><span>Consulting Charts 咨询级图表生成器</span></div>
+            <div class="post-meta-row"><span class="work-num">DATA VIS</span><span>2026-08</span></div>
+            <h1 class="detail-title">Consulting Charts 咨询级图表生成器</h1>
+            <p class="detail-lead">用声明式 JSON 快速生成瀑布图、Mekko 矩阵与离线可编辑的交互式图表文件。</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="https://github.com/your-github-id" target="_blank" rel="noopener" class="btn-pill btn-primary"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> <span>查看源码仓库</span></a>
+              <button type="button" class="btn-pill btn-secondary" data-open-modal="wechatModal"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg> <span>关注公众号获取更新</span></button>
+            </div>
+            <div class="metrics-strip"><div class="metric-box"><div class="metric-val">✦</div><div class="metric-lbl">50+ 图表模板</div></div><div class="metric-box"><div class="metric-val">✦</div><div class="metric-lbl">可编辑图形</div></div><div class="metric-box"><div class="metric-val">✦</div><div class="metric-lbl">内置配色集</div></div></div>
+          </div>
+        </section>
+        <div class="container detail-layout">
+          <article class="prose">
+            <h2 id="项目简介">项目简介</h2>
+<p>面向商业分析与战略报告场景打造的轻量级图表工具链。只需准备结构化 JSON 数据，即可同时导出原生可编辑的演示图形、高清 PNG 预览图与独立 HTML 页面。</p>
+<h2 id="支持图表类型">支持图表类型</h2>
+<ul><li><strong>结构拆解</strong>：桥接瀑布图（Bridge Waterfall）、Marimekko 市场份额图。</li><li><strong>趋势对比</strong>：双轴复合增长图、CAGR 标注箭头、分面对比看板。</li><li><strong>自动校验</strong>：内置标签防重叠检测与数据合计一致性检查。</li></ul>
+            <div class="author-cta-box">
+              <div>
+                <h4 style="color:var(--ink-primary);font-size:1.1rem;margin-bottom:4px;">觉得这个项目有启发？</h4>
+                <p style="font-size:0.9rem;color:var(--ink-secondary);margin:0;">欢迎前往 GitHub 点亮 Star，或关注公众号「你的公众号名称」交流实战细节。</p>
+              </div>
+              <div style="display:flex;gap:10px;">
+                <a href="https://github.com/your-github-id" target="_blank" rel="noopener" class="btn-pill btn-secondary"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> <span>GitHub</span></a>
+                <button type="button" class="btn-pill btn-primary" data-open-modal="wechatModal"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg> <span>公众号</span></button>
+              </div>
+            </div>
+          </article>
+          <aside class="toc-card">
+            <div class="toc-title">ON THIS PAGE · 目录</div>
+            <ul class="toc-list"><li><a href="#项目简介">项目简介</a></li><li><a href="#支持图表类型">支持图表类型</a></li></ul>
+          </aside>
+        </div>
+        </main>
+
+  <footer class="site-footer">
+    <canvas id="footerCanvas"></canvas>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark" style="margin-bottom:10px;">
+            <span class="brand-dot"></span><span>XI.SPACE</span>
+          </div>
+          <p style="font-family:var(--font-serif-italic);font-style:italic;font-size:1.15rem;color:var(--accent-sky);margin-bottom:8px;">Clarity in thought, craft in code.</p>
+          <p style="font-size:0.88rem;color:var(--ink-muted);max-width:360px;" data-zh="专注于 AI 工作流、工程实践与结构化思考。在这里沉淀我构建的工具产品、开源项目，以及长期主义的技术与商业随笔。" data-en="Focused on AI workflows, software craft, and structured thinking. A curated home for tools I build, open-source code, and long-form essays.">专注于 AI 工作流、工程实践与结构化思考。在这里沉淀我构建的工具产品、开源项目，以及长期主义的技术与商业随笔。</p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-zh="站点导航" data-en="Navigation">站点导航</div>
+          <ul class="footer-links">
+            <li><a href="../index.html#works" data-zh="精选作品集" data-en="Selected Works">精选作品集</a></li>
+            <li><a href="../blog.html" data-zh="全部博客文章" data-en="All Blog Essays">全部博客文章</a></li>
+            <li><a href="#" data-open-modal="allWorksModal" data-zh="作品总目录" data-en="Works Directory">作品总目录</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title" data-zh="关注与交流" data-en="Channels">关注与交流</div>
+          <ul class="footer-links">
+            <li><a href="https://github.com/your-github-id" target="_blank" rel="noopener">GitHub · @your-github-id</a></li>
+            <li><a href="#" data-open-modal="wechatModal">公众号 · 你的公众号名称</a></li>
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 XI STUDIO. All rights reserved.</span>
+        <span data-zh="中国 · 持续创造中" data-en="China · Building &amp; Writing">中国 · 持续创造中</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WeChat Official Account Modal -->
+  <div id="wechatModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog" style="text-align:center;">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+      <span class="section-kicker">WECHAT OFFICIAL ACCOUNT</span>
+      <h3 style="font-size:1.45rem;margin-bottom:8px;">你的公众号名称</h3>
+      <p style="font-size:0.92rem;color:var(--ink-secondary);" data-zh="扫码或搜索关注公众号，获取最新深度文章、AI 实践笔记与开源工具更新。" data-en="Scan the QR code or search the ID in WeChat to follow my latest essays and AI workflow notes.">扫码或搜索关注公众号，获取最新深度文章、AI 实践笔记与开源工具更新。</p>
+      <div class="qr-frame"><svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+      <rect width="160" height="160" rx="14" fill="#faf9f5"/>
+      <rect x="16" y="16" width="38" height="38" rx="6" fill="none" stroke="#141413" stroke-width="5"/>
+      <rect x="27" y="27" width="16" height="16" rx="3" fill="#c96442"/>
+      <rect x="106" y="16" width="38" height="38" rx="6" fill="none" stroke="#141413" stroke-width="5"/>
+      <rect x="117" y="27" width="16" height="16" rx="3" fill="#c96442"/>
+      <rect x="16" y="106" width="38" height="38" rx="6" fill="none" stroke="#141413" stroke-width="5"/>
+      <rect x="27" y="117" width="16" height="16" rx="3" fill="#c96442"/>
+      <g fill="#141413" opacity="0.85">
+        <rect x="66" y="22" width="10" height="10" rx="2"/><rect x="82" y="22" width="10" height="10" rx="2"/>
+        <rect x="66" y="38" width="26" height="10" rx="2"/><rect x="22" y="66" width="26" height="10" rx="2"/>
+        <rect x="64" y="64" width="32" height="32" rx="8" fill="#f7ebe5" stroke="#c96442" stroke-width="2"/>
+        <circle cx="80" cy="80" r="6" fill="#c96442"/>
+        <rect x="108" y="68" width="28" height="10" rx="2"/><rect x="108" y="86" width="12" height="12" rx="2"/>
+        <rect x="68" y="108" width="12" height="28" rx="2"/><rect x="88" y="112" width="22" height="10" rx="2"/>
+        <rect x="118" y="112" width="22" height="24" rx="4" fill="#c96442"/>
+      </g>
+      <title>你的公众号名称</title>
+    </svg></div>
+      <p style="font-size:0.8rem;color:var(--ink-muted);margin-bottom:16px;">微信号 / ID：<code>your_wechat_id</code>（放入真实二维码图片后自动替换）</p>
+      <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="btn-pill btn-primary" data-copy-text="你的公众号名称" data-zh="复制公众号名称" data-en="Copy Account Name">复制公众号名称</button>
+        <button type="button" class="btn-pill btn-secondary" data-copy-text="your_wechat_id" data-zh="复制微信号 ID" data-en="Copy WeChat ID">复制微信号 ID</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- All Works Directory Modal -->
+  <div id="allWorksModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog wide">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+      <span class="section-kicker">ALL WORKS · 全部作品目录</span>
+      <h3 style="font-size:1.5rem;margin-bottom:16px;">共 5 件代表作品</h3>
+      <div><a href="../work/deep-research-suite.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Deep Research Agent 工作流套件</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">把复杂的商业尽调、行业研究与交叉验证封装成可追溯的 AI 研究流水线。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="../work/inbox-tidy.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Inbox Tidy 智能知识库归档器</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">自动扫描桌面与下载目录，按语义重命名并归档至本地 Obsidian 知识库与冷存储。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="../work/storyline-deck.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Storyline Deck 金字塔故事线引擎</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">将零散访谈纪要、数据表与网页摘录重构为 SCQA 主线与逐页演示文稿大纲。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="../work/consulting-charts.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Consulting Charts 咨询级图表生成器</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">用声明式 JSON 快速生成瀑布图、Mekko 矩阵与离线可编辑的交互式图表文件。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="../work/lightfolio-engine.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">LightFolio 零依赖个人主页生成器</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">清爽编辑风的「作品集 + 博客」二合一静态建站模板，纯 Markdown 驱动、秒级构建。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a></div>
+    </div>
+  </div>
+
+  <script src="../assets/main.js?v=2654c317"></script>
+</body>
+</html>

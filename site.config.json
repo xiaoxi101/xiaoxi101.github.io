@@ -1,0 +1,50 @@
+{
+  "brand": {
+    "wordmark": "XI.SPACE",
+    "displayTitle": "XI STUDIO.",
+    "motto": "Clarity in thought, craft in code.",
+    "eyebrowZh": "作品集 · 深度博客 · 开源探索",
+    "eyebrowEn": "PORTFOLIO · ESSAYS · OPEN SOURCE",
+    "bioZh": "专注于 AI 工作流、工程实践与结构化思考。在这里沉淀我构建的工具产品、开源项目，以及长期主义的技术与商业随笔。",
+    "bioEn": "Focused on AI workflows, software craft, and structured thinking. A curated home for tools I build, open-source code, and long-form essays.",
+    "locationZh": "中国 · 持续创造中",
+    "locationEn": "China · Building & Writing",
+    "copyrightYear": "2026"
+  },
+  "social": {
+    "githubUrl": "https://github.com/your-github-id",
+    "githubHandle": "@your-github-id",
+    "wechatAccountName": "你的公众号名称",
+    "wechatAccountId": "your_wechat_id",
+    "wechatDescZh": "扫码或搜索关注公众号，获取最新深度文章、AI 实践笔记与开源工具更新。",
+    "wechatDescEn": "Scan the QR code or search the ID in WeChat to follow my latest essays and AI workflow notes.",
+    "wechatQrImage": "",
+    "email": "hello@example.com"
+  },
+  "categories": [
+    {
+      "id": "ai-agents",
+      "num": "01",
+      "nameZh": "AI Agent 与工作流",
+      "nameEn": "AI Agents & Workflows",
+      "descZh": "把复杂的调研、写作与分析方法封装为可复用的智能体工具。",
+      "descEn": "Turning research, writing, and analysis methodologies into reusable agents."
+    },
+    {
+      "id": "open-source",
+      "num": "02",
+      "nameZh": "开源工具与工程",
+      "nameEn": "Open Source & DevTools",
+      "descZh": "轻量、高颜值、开箱即用的开发者工具与自动化脚本。",
+      "descEn": "Lightweight, well-crafted developer utilities and automation toolkits."
+    },
+    {
+      "id": "research-design",
+      "num": "03",
+      "nameZh": "研究报告与可视化",
+      "nameEn": "Research & Data Design",
+      "descZh": "结合数据证据、商业逻辑与阅读体验的图文交付物。",
+      "descEn": "Combining empirical evidence, clear narrative, and visual exhibits."
+    }
+  ]
+}

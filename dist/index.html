@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XI STUDIO. — 作品集与博客</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=2654c317">
+</head>
+<body>
+  
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-mark">
+        <span class="brand-dot"></span>
+        <span>XI.SPACE</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#works" class="nav-link " data-zh="作品集" data-en="Works">作品集</a>
+        <a href="blog.html" class="nav-link " data-zh="博客专栏" data-en="Blog">博客专栏</a>
+        <a href="index.html#connect" class="nav-link" data-zh="关于与联系" data-en="Connect">关于与联系</a>
+        <a href="https://github.com/your-github-id" target="_blank" rel="noopener" class="nav-link"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>GitHub</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggleBtn" type="button" class="keycap-btn" title="切换中英文 / Switch Language">
+          <span class="keycap-led"></span>
+          <span id="langKeyLabel">中 / EN</span>
+        </button>
+        <button type="button" class="btn-pill btn-primary" data-open-modal="wechatModal">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg>
+          <span data-zh="公众号" data-en="WeChat">公众号</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <canvas id="heroCanvas"></canvas>
+      <div class="container hero-inner">
+        <div class="hero-seal-wrap">
+          <svg class="hero-seal-svg" viewBox="0 0 120 120">
+            <defs><path id="circlePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/></defs>
+            <text><textPath href="#circlePath">PORTFOLIO · ESSAYS · OPEN SOURCE · CRAFT ·</textPath></text>
+          </svg>
+          <div class="hero-seal-core">✳</div>
+        </div>
+        <div class="eyebrow-badge">
+          <span class="eyebrow-diamond">◆</span>
+          <span data-zh="作品集 · 深度博客 · 开源探索" data-en="PORTFOLIO · ESSAYS · OPEN SOURCE">作品集 · 深度博客 · 开源探索</span>
+          <span class="eyebrow-diamond">◆</span>
+        </div>
+        <h1 class="hero-title">XI STUDIO.</h1>
+        <p class="hero-motto">Clarity in thought, craft in code.</p>
+        <p class="hero-bio" data-zh="专注于 AI 工作流、工程实践与结构化思考。在这里沉淀我构建的工具产品、开源项目，以及长期主义的技术与商业随笔。" data-en="Focused on AI workflows, software craft, and structured thinking. A curated home for tools I build, open-source code, and long-form essays.">专注于 AI 工作流、工程实践与结构化思考。在这里沉淀我构建的工具产品、开源项目，以及长期主义的技术与商业随笔。</p>
+        <div class="hero-cta-row">
+          <button type="button" class="btn-pill btn-primary" data-open-modal="wechatModal">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg>
+            <span data-zh="关注公众号" data-en="Follow WeChat">关注公众号</span>
+          </button>
+          <a href="https://github.com/your-github-id" target="_blank" rel="noopener" class="btn-pill btn-secondary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span data-zh="GitHub 主页" data-en="GitHub Profile">GitHub 主页</span>
+          </a>
+          <a href="#works" class="btn-pill btn-ghost" data-zh="浏览作品集 ↓" data-en="Explore Works ↓">浏览作品集 ↓</a>
+          <a href="#blog" class="btn-pill btn-ghost" data-zh="阅读博客 ↓" data-en="Read Blog ↓">阅读博客 ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip"><span class="stat-num">5</span><span class="stat-label" data-zh="精选作品" data-en="Selected Works">精选作品</span></div>
+          <div class="stat-chip"><span class="stat-num">3</span><span class="stat-label" data-zh="深度文章" data-en="Long-form Essays">深度文章</span></div>
+          <div class="stat-chip"><span class="stat-num">100%</span><span class="stat-label" data-zh="开源与原创沉淀" data-en="Original Craft">开源与原创沉淀</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">SELECTED WORKS · 作品集</span>
+            <h2 class="section-title" data-zh="3 大方向，5 件精选作品" data-en="5 Curated Works Across 3 Pillars">3 大方向，5 件精选作品</h2>
+            <p class="section-subtitle" data-zh="涵盖 AI 智能体工作流、开源效率工具与研究可视化交付物。" data-en="Spanning AI agent workflows, developer tools, and visual research deliverables.">涵盖 AI 智能体工作流、开源效率工具与研究可视化交付物。</p>
+          </div>
+        </div>
+        <div class="filter-bar" data-filter-group="[data-work-card]"><button class="filter-tab active" data-filter="all" data-zh="全部作品" data-en="All Works">全部作品</button><button class="filter-tab" data-filter="ai-agents" data-zh="AI Agent 与工作流" data-en="AI Agents &amp; Workflows">AI Agent 与工作流</button><button class="filter-tab" data-filter="open-source" data-zh="开源工具与工程" data-en="Open Source &amp; DevTools">开源工具与工程</button><button class="filter-tab" data-filter="research-design" data-zh="研究报告与可视化" data-en="Research &amp; Data Design">研究报告与可视化</button></div>
+        <div class="works-grid"><a href="work/deep-research-suite.html" class="work-card" data-work-card data-category="ai-agents">
+          <div>
+            <div class="work-card-top">
+              <span class="work-num">01</span>
+              <span class="work-badge">AGENT SKILL</span>
+            </div>
+            <h3 class="work-title">Deep Research Agent 工作流套件</h3>
+            <p class="work-summary">把复杂的商业尽调、行业研究与交叉验证封装成可追溯的 AI 研究流水线。</p>
+          </div>
+          <div class="work-meta-footer">
+            <div class="work-tags"><span class="tag-pill">Agent</span><span class="tag-pill">Deep Research</span><span class="tag-pill">Python</span></div>
+            <span class="work-arrow" data-zh="详情 →" data-en="View →">详情 →</span>
+          </div>
+        </a><a href="work/inbox-tidy.html" class="work-card" data-work-card data-category="open-source">
+          <div>
+            <div class="work-card-top">
+              <span class="work-num">02</span>
+              <span class="work-badge">CLI &amp; AUTOMATION</span>
+            </div>
+            <h3 class="work-title">Inbox Tidy 智能知识库归档器</h3>
+            <p class="work-summary">自动扫描桌面与下载目录，按语义重命名并归档至本地 Obsidian 知识库与冷存储。</p>
+          </div>
+          <div class="work-meta-footer">
+            <div class="work-tags"><span class="tag-pill">Obsidian</span><span class="tag-pill">macOS</span><span class="tag-pill">CLI</span></div>
+            <span class="work-arrow" data-zh="详情 →" data-en="View →">详情 →</span>
+          </div>
+        </a><a href="work/storyline-deck.html" class="work-card" data-work-card data-category="ai-agents">
+          <div>
+            <div class="work-card-top">
+              <span class="work-num">03</span>
+              <span class="work-badge">WORKFLOW</span>
+            </div>
+            <h3 class="work-title">Storyline Deck 金字塔故事线引擎</h3>
+            <p class="work-summary">将零散访谈纪要、数据表与网页摘录重构为 SCQA 主线与逐页演示文稿大纲。</p>
+          </div>
+          <div class="work-meta-footer">
+            <div class="work-tags"><span class="tag-pill">SCQA</span><span class="tag-pill">Storytelling</span><span class="tag-pill">Consulting</span></div>
+            <span class="work-arrow" data-zh="详情 →" data-en="View →">详情 →</span>
+          </div>
+        </a><a href="work/consulting-charts.html" class="work-card" data-work-card data-category="research-design">
+          <div>
+            <div class="work-card-top">
+              <span class="work-num">04</span>
+              <span class="work-badge">DATA VIS</span>
+            </div>
+            <h3 class="work-title">Consulting Charts 咨询级图表生成器</h3>
+            <p class="work-summary">用声明式 JSON 快速生成瀑布图、Mekko 矩阵与离线可编辑的交互式图表文件。</p>
+          </div>
+          <div class="work-meta-footer">
+            <div class="work-tags"><span class="tag-pill">Visualization</span><span class="tag-pill">PPTX</span><span class="tag-pill">HTML</span></div>
+            <span class="work-arrow" data-zh="详情 →" data-en="View →">详情 →</span>
+          </div>
+        </a><a href="work/lightfolio-engine.html" class="work-card" data-work-card data-category="open-source">
+          <div>
+            <div class="work-card-top">
+              <span class="work-num">05</span>
+              <span class="work-badge">STATIC SITE</span>
+            </div>
+            <h3 class="work-title">LightFolio 零依赖个人主页生成器</h3>
+            <p class="work-summary">清爽编辑风的「作品集 + 博客」二合一静态建站模板，纯 Markdown 驱动、秒级构建。</p>
+          </div>
+          <div class="work-meta-footer">
+            <div class="work-tags"><span class="tag-pill">Static Site</span><span class="tag-pill">Markdown</span><span class="tag-pill">Design</span></div>
+            <span class="work-arrow" data-zh="详情 →" data-en="View →">详情 →</span>
+          </div>
+        </a><button type="button" class="work-card all-works-card" data-open-modal="allWorksModal">
+      <div>
+        <div class="work-card-top">
+          <span class="work-num">ALL · 5</span>
+          <span class="work-badge">DIRECTORY</span>
+        </div>
+        <h3 class="work-title" data-zh="浏览全部作品目录" data-en="Browse Full Works Archive">浏览全部作品目录</h3>
+        <p class="work-summary" data-zh="在一个清爽弹窗中快速检索所有开源项目、Agent 技能与研究交付物。" data-en="Quickly browse every open-source tool, agent workflow, and report in one modal.">在一个清爽弹窗中快速检索所有开源项目、Agent 技能与研究交付物。</p>
+      </div>
+      <div class="work-meta-footer">
+        <span class="tag-pill">3 大核心方向</span>
+        <span class="work-arrow" data-zh="展开目录 →" data-en="Open →">展开目录 →</span>
+      </div>
+    </button></div>
+      </div>
+    </section>
+
+    <section id="blog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">WRITING & ESSAYS · 博客专栏</span>
+            <h2 class="section-title" data-zh="最新思考与实践笔记" data-en="Latest Essays & Field Notes">最新思考与实践笔记</h2>
+            <p class="section-subtitle" data-zh="记录工程实践、AI 方法论与长期主义复盘，与公众号同步更新。" data-en="Long-form writing on engineering craft, AI workflows, and structured thinking.">记录工程实践、AI 方法论与长期主义复盘，与公众号同步更新。</p>
+          </div>
+          <a href="blog.html" class="btn-pill btn-secondary" data-zh="查看全部文章 →" data-en="All Articles →">查看全部文章 →</a>
+        </div>
+        <a href="blog/reusable-ai-skills.html" class="blog-featured">
+      <div>
+        <div class="post-meta-row">
+          <span class="featured-badge" data-zh="精选长文" data-en="FEATURED">精选长文</span>
+          <span>2026-12-01</span>
+          <span>·</span>
+          <span>6 分钟阅读</span>
+        </div>
+        <h3 style="font-family:var(--font-display);font-size:1.58rem;font-weight:600;color:var(--ink-primary);margin-bottom:12px;line-height:1.35;">如何构建可复用的个人 AI 技能体系：从单次 Prompt 到工程化工作流</h3>
+        <p style="color:var(--ink-secondary);margin-bottom:20px;">真正拉开生产力差距的，不是收藏一百条提示词，而是把你解决复杂问题的思维框架固化成可验证、可迭代的模块化技能。</p>
+        <span class="work-arrow" data-zh="阅读全文 →" data-en="Read Essay →">阅读全文 →</span>
+      </div>
+      <div class="blog-featured-visual">
+        <span style="font-family:var(--font-mono);font-size:0.75rem;color:var(--accent-sky);letter-spacing:0.12em;">ESSAY HIGHLIGHT</span>
+        <div style="font-family:var(--font-serif-italic);font-style:italic;font-size:1.45rem;color:var(--ink-primary);line-height:1.35;">“From scattered prompts to verifiable workflows.”</div>
+        <div class="work-tags"><span class="tag-pill" style="background:#fff;">AI Agent</span><span class="tag-pill" style="background:#fff;">工作流</span><span class="tag-pill" style="background:#fff;">思考</span></div>
+      </div>
+    </a>
+        <div class="blog-grid"><a href="blog/minimalist-personal-site.html" class="post-card">
+          <div>
+            <div class="post-meta-row">
+              <span>2026-11-20</span>
+              <span>·</span>
+              <span>4 分钟阅读</span>
+            </div>
+            <h3 class="post-title">极简主义建站指南：为什么你的个人主页不需要复杂的后端</h3>
+            <p class="post-excerpt">对个人作品集与深度博客而言，静态预渲染加上纯 Markdown 写作，依然是兼顾颜值、速度与十年可维护性的最优解。</p>
+          </div>
+          <div class="work-meta-footer">
+            <div class="work-tags"><span class="tag-pill">建站</span><span class="tag-pill">设计</span><span class="tag-pill">独立开发</span></div>
+            <span class="work-arrow" data-zh="阅读 →" data-en="Read →">阅读 →</span>
+          </div>
+        </a><a href="blog/local-first-knowledge-loop.html" class="post-card">
+          <div>
+            <div class="post-meta-row">
+              <span>2026-11-08</span>
+              <span>·</span>
+              <span>5 分钟阅读</span>
+            </div>
+            <h3 class="post-title">用好本地优先（Local-First）知识库：连接输入、思考与公开表达</h3>
+            <p class="post-excerpt">让日常阅读摘录、项目复盘与公开博客形成闭环，用最小阻力完成从私有卡片到公开作品的跃迁。</p>
+          </div>
+          <div class="work-meta-footer">
+            <div class="work-tags"><span class="tag-pill">知识管理</span><span class="tag-pill">Obsidian</span><span class="tag-pill">写作</span></div>
+            <span class="work-arrow" data-zh="阅读 →" data-en="Read →">阅读 →</span>
+          </div>
+        </a></div>
+      </div>
+    </section>
+
+    <section id="connect" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">CONNECT · 订阅与开源</span>
+            <h2 class="section-title" data-zh="在这里找到我" data-en="Find Me Online">在这里找到我</h2>
+          </div>
+        </div>
+        <div class="connect-grid">
+          <div class="connect-card">
+            <div>
+              <span class="section-kicker">OPEN SOURCE</span>
+              <h3 style="font-size:1.35rem;margin-bottom:8px;">GitHub · @your-github-id</h3>
+              <p style="color:var(--ink-secondary);font-size:0.94rem;margin-bottom:18px;" data-zh="查看我的开源仓库、工具源码与持续更新的实验项目，欢迎 Star 与交流。" data-en="Explore my open-source repositories, workflow scripts, and experiments on GitHub.">查看我的开源仓库、工具源码与持续更新的实验项目，欢迎 Star 与交流。</p>
+              <a href="https://github.com/your-github-id" target="_blank" rel="noopener" class="btn-pill btn-secondary"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg> <span>访问 GitHub 主页 →</span></a>
+            </div>
+            <div class="connect-icon github"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.39-3.88-1.39-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.07 11.07 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></div>
+          </div>
+          <div class="connect-card">
+            <div>
+              <span class="section-kicker">WECHAT NEWSLETTER</span>
+              <h3 style="font-size:1.35rem;margin-bottom:8px;">公众号 · 你的公众号名称</h3>
+              <p style="color:var(--ink-secondary);font-size:0.94rem;margin-bottom:18px;">扫码或搜索关注公众号，获取最新深度文章、AI 实践笔记与开源工具更新。</p>
+              <button type="button" class="btn-pill btn-primary" data-open-modal="wechatModal"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg> <span>扫码关注 / 复制名称</span></button>
+            </div>
+            <div class="connect-icon wechat"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </main>
+
+  <footer class="site-footer">
+    <canvas id="footerCanvas"></canvas>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark" style="margin-bottom:10px;">
+            <span class="brand-dot"></span><span>XI.SPACE</span>
+          </div>
+          <p style="font-family:var(--font-serif-italic);font-style:italic;font-size:1.15rem;color:var(--accent-sky);margin-bottom:8px;">Clarity in thought, craft in code.</p>
+          <p style="font-size:0.88rem;color:var(--ink-muted);max-width:360px;" data-zh="专注于 AI 工作流、工程实践与结构化思考。在这里沉淀我构建的工具产品、开源项目，以及长期主义的技术与商业随笔。" data-en="Focused on AI workflows, software craft, and structured thinking. A curated home for tools I build, open-source code, and long-form essays.">专注于 AI 工作流、工程实践与结构化思考。在这里沉淀我构建的工具产品、开源项目，以及长期主义的技术与商业随笔。</p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-zh="站点导航" data-en="Navigation">站点导航</div>
+          <ul class="footer-links">
+            <li><a href="index.html#works" data-zh="精选作品集" data-en="Selected Works">精选作品集</a></li>
+            <li><a href="blog.html" data-zh="全部博客文章" data-en="All Blog Essays">全部博客文章</a></li>
+            <li><a href="#" data-open-modal="allWorksModal" data-zh="作品总目录" data-en="Works Directory">作品总目录</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title" data-zh="关注与交流" data-en="Channels">关注与交流</div>
+          <ul class="footer-links">
+            <li><a href="https://github.com/your-github-id" target="_blank" rel="noopener">GitHub · @your-github-id</a></li>
+            <li><a href="#" data-open-modal="wechatModal">公众号 · 你的公众号名称</a></li>
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 XI STUDIO. All rights reserved.</span>
+        <span data-zh="中国 · 持续创造中" data-en="China · Building &amp; Writing">中国 · 持续创造中</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WeChat Official Account Modal -->
+  <div id="wechatModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog" style="text-align:center;">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+      <span class="section-kicker">WECHAT OFFICIAL ACCOUNT</span>
+      <h3 style="font-size:1.45rem;margin-bottom:8px;">你的公众号名称</h3>
+      <p style="font-size:0.92rem;color:var(--ink-secondary);" data-zh="扫码或搜索关注公众号，获取最新深度文章、AI 实践笔记与开源工具更新。" data-en="Scan the QR code or search the ID in WeChat to follow my latest essays and AI workflow notes.">扫码或搜索关注公众号，获取最新深度文章、AI 实践笔记与开源工具更新。</p>
+      <div class="qr-frame"><svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+      <rect width="160" height="160" rx="14" fill="#faf9f5"/>
+      <rect x="16" y="16" width="38" height="38" rx="6" fill="none" stroke="#141413" stroke-width="5"/>
+      <rect x="27" y="27" width="16" height="16" rx="3" fill="#c96442"/>
+      <rect x="106" y="16" width="38" height="38" rx="6" fill="none" stroke="#141413" stroke-width="5"/>
+      <rect x="117" y="27" width="16" height="16" rx="3" fill="#c96442"/>
+      <rect x="16" y="106" width="38" height="38" rx="6" fill="none" stroke="#141413" stroke-width="5"/>
+      <rect x="27" y="117" width="16" height="16" rx="3" fill="#c96442"/>
+      <g fill="#141413" opacity="0.85">
+        <rect x="66" y="22" width="10" height="10" rx="2"/><rect x="82" y="22" width="10" height="10" rx="2"/>
+        <rect x="66" y="38" width="26" height="10" rx="2"/><rect x="22" y="66" width="26" height="10" rx="2"/>
+        <rect x="64" y="64" width="32" height="32" rx="8" fill="#f7ebe5" stroke="#c96442" stroke-width="2"/>
+        <circle cx="80" cy="80" r="6" fill="#c96442"/>
+        <rect x="108" y="68" width="28" height="10" rx="2"/><rect x="108" y="86" width="12" height="12" rx="2"/>
+        <rect x="68" y="108" width="12" height="28" rx="2"/><rect x="88" y="112" width="22" height="10" rx="2"/>
+        <rect x="118" y="112" width="22" height="24" rx="4" fill="#c96442"/>
+      </g>
+      <title>你的公众号名称</title>
+    </svg></div>
+      <p style="font-size:0.8rem;color:var(--ink-muted);margin-bottom:16px;">微信号 / ID：<code>your_wechat_id</code>（放入真实二维码图片后自动替换）</p>
+      <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+        <button type="button" class="btn-pill btn-primary" data-copy-text="你的公众号名称" data-zh="复制公众号名称" data-en="Copy Account Name">复制公众号名称</button>
+        <button type="button" class="btn-pill btn-secondary" data-copy-text="your_wechat_id" data-zh="复制微信号 ID" data-en="Copy WeChat ID">复制微信号 ID</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- All Works Directory Modal -->
+  <div id="allWorksModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-dialog wide">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">×</button>
+      <span class="section-kicker">ALL WORKS · 全部作品目录</span>
+      <h3 style="font-size:1.5rem;margin-bottom:16px;">共 5 件代表作品</h3>
+      <div><a href="work/deep-research-suite.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Deep Research Agent 工作流套件</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">把复杂的商业尽调、行业研究与交叉验证封装成可追溯的 AI 研究流水线。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="work/inbox-tidy.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Inbox Tidy 智能知识库归档器</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">自动扫描桌面与下载目录，按语义重命名并归档至本地 Obsidian 知识库与冷存储。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="work/storyline-deck.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Storyline Deck 金字塔故事线引擎</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">将零散访谈纪要、数据表与网页摘录重构为 SCQA 主线与逐页演示文稿大纲。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="work/consulting-charts.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">Consulting Charts 咨询级图表生成器</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">用声明式 JSON 快速生成瀑布图、Mekko 矩阵与离线可编辑的交互式图表文件。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a><a href="work/lightfolio-engine.html" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-subtle);">
+          <div>
+            <div style="font-weight:700;color:var(--ink-primary);">LightFolio 零依赖个人主页生成器</div>
+            <div style="font-size:0.86rem;color:var(--ink-muted);">清爽编辑风的「作品集 + 博客」二合一静态建站模板，纯 Markdown 驱动、秒级构建。</div>
+          </div>
+          <span class="work-arrow" style="flex-shrink:0;margin-left:16px;">查看 →</span>
+        </a></div>
+    </div>
+  </div>
+
+  <script src="assets/main.js?v=2654c317"></script>
+</body>
+</html>
