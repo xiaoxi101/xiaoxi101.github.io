@@ -157,6 +157,24 @@ def page_shell(cfg, title, body_html, prefix="", active="", progress=False, work
         for w in works
     )
 
+    qr_hint = "" if s.get("wechatQrImage") else "（放入真实二维码图片后自动替换）"
+    if s.get("wechatAccountId"):
+        wechat_id_line = (
+            f'<p style="font-size:0.8rem;color:var(--ink-muted);margin-bottom:16px;">'
+            f'微信号 / ID：<code>{html.escape(s["wechatAccountId"])}</code>{qr_hint}</p>'
+        )
+        copy_id_btn = (
+            f'<button type="button" class="btn-pill btn-secondary" '
+            f'data-copy-text="{html.escape(s["wechatAccountId"])}" '
+            f'data-zh="复制微信号 ID" data-en="Copy WeChat ID">复制微信号 ID</button>'
+        )
+    else:
+        wechat_id_line = (
+            f'<p style="font-size:0.8rem;color:var(--ink-muted);margin-bottom:16px;">'
+            f'微信搜一搜：<code>{html.escape(s["wechatAccountName"])}</code>{qr_hint}</p>'
+        )
+        copy_id_btn = ""
+
     prog_html = '<div id="readingProgress" class="reading-progress"></div>' if progress else ""
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -241,10 +259,10 @@ def page_shell(cfg, title, body_html, prefix="", active="", progress=False, work
       <h3 style="font-size:1.45rem;margin-bottom:8px;">{html.escape(s["wechatAccountName"])}</h3>
       <p style="font-size:0.92rem;color:var(--ink-secondary);" data-zh="{html.escape(s['wechatDescZh'])}" data-en="{html.escape(s['wechatDescEn'])}">{html.escape(s["wechatDescZh"])}</p>
       <div class="qr-frame">{qr_media}</div>
-      <p style="font-size:0.8rem;color:var(--ink-muted);margin-bottom:16px;">微信号 / ID：<code>{html.escape(s["wechatAccountId"])}</code>（放入真实二维码图片后自动替换）</p>
+      {wechat_id_line}
       <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
         <button type="button" class="btn-pill btn-primary" data-copy-text="{html.escape(s['wechatAccountName'])}" data-zh="复制公众号名称" data-en="Copy Account Name">复制公众号名称</button>
-        <button type="button" class="btn-pill btn-secondary" data-copy-text="{html.escape(s['wechatAccountId'])}" data-zh="复制微信号 ID" data-en="Copy WeChat ID">复制微信号 ID</button>
+        {copy_id_btn}
       </div>
     </div>
   </div>
